@@ -1,5 +1,3 @@
-# CRE Email Assistant - Project Requirements Document
-
 ## Project Overview
 The CRE Email Assistant is an AI-powered email management system designed specifically for commercial real estate brokers. The system automatically organizes email communications into intelligent "Capsules" that group related conversations about specific deals, properties, or projects. This helps busy brokers track and reference important information without manual organization.
 
